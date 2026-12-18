@@ -1,0 +1,795 @@
+{
+  "features": "data/features_clean_masked.npz",
+  "position_label_purity": 1.0,
+  "unique_positions": 93,
+  "models": {
+    "camera": {
+      "position_lookup": {
+        "folds": [
+          {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1364,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1334,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1122,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          }
+        ],
+        "n": 7268,
+        "accuracy_with_uncovered_as_wrong": 0.0,
+        "mean_fold_accuracy_if_covered": 0.0,
+        "mean_coverage": 0.0
+      },
+      "plant_lookup": {
+        "folds": [
+          {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1364,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1334,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1122,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          }
+        ],
+        "n": 7268,
+        "accuracy_with_uncovered_as_wrong": 0.0,
+        "mean_fold_accuracy_if_covered": 0.0,
+        "mean_coverage": 0.0
+      },
+      "camera_lookup": {
+        "folds": [
+          {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1364,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1334,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          {
+            "n": 1122,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          }
+        ],
+        "n": 7268,
+        "accuracy_with_uncovered_as_wrong": 0.0,
+        "mean_fold_accuracy_if_covered": 0.0,
+        "mean_coverage": 0.0
+      },
+      "plant_centroid": {
+        "folds": [
+          {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.042923433874709975
+          },
+          {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.08120649651972157
+          },
+          {
+            "n": 1364,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.062316715542521994
+          },
+          {
+            "n": 1334,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.15067466266866567
+          },
+          {
+            "n": 1122,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.16042780748663102
+          }
+        ],
+        "n": 7268,
+        "treatment_accuracy_from_predicted_group": 0.09356081452944413,
+        "mean_group_coverage": 0.0,
+        "mean_group_top1_accuracy_if_covered": 0.0
+      },
+      "camera_centroid": {
+        "folds": [
+          {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.009860788863109048
+          },
+          {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.03074245939675174
+          },
+          {
+            "n": 1364,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.14442815249266863
+          },
+          {
+            "n": 1334,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.15517241379310345
+          },
+          {
+            "n": 1122,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.0196078431372549
+          }
+        ],
+        "n": 7268,
+        "treatment_accuracy_from_predicted_group": 0.0682443588332416,
+        "mean_group_coverage": 0.0,
+        "mean_group_top1_accuracy_if_covered": 0.0
+      },
+      "fold_details": {
+        "0": {
+          "train_windows": 5544,
+          "validation_windows": 1724,
+          "position_lookup": {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_lookup": {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "camera_lookup": {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_centroid": {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.042923433874709975
+          },
+          "camera_centroid": {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.009860788863109048
+          }
+        },
+        "1": {
+          "train_windows": 5544,
+          "validation_windows": 1724,
+          "position_lookup": {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_lookup": {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "camera_lookup": {
+            "n": 1724,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_centroid": {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.08120649651972157
+          },
+          "camera_centroid": {
+            "n": 1724,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.03074245939675174
+          }
+        },
+        "2": {
+          "train_windows": 5904,
+          "validation_windows": 1364,
+          "position_lookup": {
+            "n": 1364,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_lookup": {
+            "n": 1364,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "camera_lookup": {
+            "n": 1364,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_centroid": {
+            "n": 1364,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.062316715542521994
+          },
+          "camera_centroid": {
+            "n": 1364,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.14442815249266863
+          }
+        },
+        "3": {
+          "train_windows": 5934,
+          "validation_windows": 1334,
+          "position_lookup": {
+            "n": 1334,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_lookup": {
+            "n": 1334,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "camera_lookup": {
+            "n": 1334,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_centroid": {
+            "n": 1334,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.15067466266866567
+          },
+          "camera_centroid": {
+            "n": 1334,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.15517241379310345
+          }
+        },
+        "4": {
+          "train_windows": 6146,
+          "validation_windows": 1122,
+          "position_lookup": {
+            "n": 1122,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_lookup": {
+            "n": 1122,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "camera_lookup": {
+            "n": 1122,
+            "covered": 0,
+            "coverage": 0.0,
+            "accuracy_if_covered": 0.0,
+            "accuracy_with_uncovered_as_wrong": 0.0
+          },
+          "plant_centroid": {
+            "n": 1122,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.16042780748663102
+          },
+          "camera_centroid": {
+            "n": 1122,
+            "group_coverage": 0.0,
+            "group_top1_accuracy_if_covered": 0.0,
+            "treatment_accuracy_from_predicted_group": 0.0196078431372549
+          }
+        }
+      }
+    },
+    "time_block": {
+      "position_lookup": {
+        "folds": [
+          {
+            "n": 1067,
+            "covered": 1067,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 963,
+            "covered": 963,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 922,
+            "covered": 922,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          }
+        ],
+        "n": 4966,
+        "accuracy_with_uncovered_as_wrong": 1.0,
+        "mean_fold_accuracy_if_covered": 1.0,
+        "mean_coverage": 1.0
+      },
+      "plant_lookup": {
+        "folds": [
+          {
+            "n": 1067,
+            "covered": 1067,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 963,
+            "covered": 963,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          {
+            "n": 922,
+            "covered": 922,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          }
+        ],
+        "n": 4966,
+        "accuracy_with_uncovered_as_wrong": 1.0,
+        "mean_fold_accuracy_if_covered": 1.0,
+        "mean_coverage": 1.0
+      },
+      "camera_lookup": {
+        "folds": [
+          {
+            "n": 1067,
+            "covered": 1067,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.6644798500468604,
+            "accuracy_with_uncovered_as_wrong": 0.6644798500468604
+          },
+          {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.663356504468719,
+            "accuracy_with_uncovered_as_wrong": 0.663356504468719
+          },
+          {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.663356504468719,
+            "accuracy_with_uncovered_as_wrong": 0.663356504468719
+          },
+          {
+            "n": 963,
+            "covered": 963,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.652128764278297,
+            "accuracy_with_uncovered_as_wrong": 0.652128764278297
+          },
+          {
+            "n": 922,
+            "covered": 922,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.6648590021691974,
+            "accuracy_with_uncovered_as_wrong": 0.6648590021691974
+          }
+        ],
+        "n": 4966,
+        "accuracy_with_uncovered_as_wrong": 0.6616995569875151,
+        "mean_fold_accuracy_if_covered": 0.6616361250863585,
+        "mean_coverage": 1.0
+      },
+      "plant_centroid": {
+        "folds": [
+          {
+            "n": 1067,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.1302717900656045,
+            "treatment_accuracy_from_predicted_group": 0.3083411433926898
+          },
+          {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.5998013902681232,
+            "treatment_accuracy_from_predicted_group": 0.6802383316782522
+          },
+          {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.733862959285005,
+            "treatment_accuracy_from_predicted_group": 0.8113207547169812
+          },
+          {
+            "n": 963,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.7092419522326064,
+            "treatment_accuracy_from_predicted_group": 0.7881619937694704
+          },
+          {
+            "n": 922,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.6301518438177874,
+            "treatment_accuracy_from_predicted_group": 0.762472885032538
+          }
+        ],
+        "n": 4966,
+        "treatment_accuracy_from_predicted_group": 0.6631091421667338,
+        "mean_group_coverage": 1.0,
+        "mean_group_top1_accuracy_if_covered": 0.5606659871338253
+      },
+      "camera_centroid": {
+        "folds": [
+          {
+            "n": 1067,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.08153701968134958,
+            "treatment_accuracy_from_predicted_group": 0.1733833177132146
+          },
+          {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.31082423038728896,
+            "treatment_accuracy_from_predicted_group": 0.2671300893743793
+          },
+          {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.3644488579940417,
+            "treatment_accuracy_from_predicted_group": 0.31976166832174774
+          },
+          {
+            "n": 963,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.4039460020768432,
+            "treatment_accuracy_from_predicted_group": 0.387331256490135
+          },
+          {
+            "n": 922,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.368763557483731,
+            "treatment_accuracy_from_predicted_group": 0.3665943600867679
+          }
+        ],
+        "n": 4966,
+        "treatment_accuracy_from_predicted_group": 0.2994361659283125,
+        "mean_group_coverage": 1.0,
+        "mean_group_top1_accuracy_if_covered": 0.3059039335246509
+      },
+      "fold_details": {
+        "0": {
+          "train_windows": 5621,
+          "validation_windows": 1067,
+          "position_lookup": {
+            "n": 1067,
+            "covered": 1067,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "plant_lookup": {
+            "n": 1067,
+            "covered": 1067,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "camera_lookup": {
+            "n": 1067,
+            "covered": 1067,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.6644798500468604,
+            "accuracy_with_uncovered_as_wrong": 0.6644798500468604
+          },
+          "plant_centroid": {
+            "n": 1067,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.1302717900656045,
+            "treatment_accuracy_from_predicted_group": 0.3083411433926898
+          },
+          "camera_centroid": {
+            "n": 1067,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.08153701968134958,
+            "treatment_accuracy_from_predicted_group": 0.1733833177132146
+          }
+        },
+        "1": {
+          "train_windows": 5101,
+          "validation_windows": 1007,
+          "position_lookup": {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "plant_lookup": {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "camera_lookup": {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.663356504468719,
+            "accuracy_with_uncovered_as_wrong": 0.663356504468719
+          },
+          "plant_centroid": {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.5998013902681232,
+            "treatment_accuracy_from_predicted_group": 0.6802383316782522
+          },
+          "camera_centroid": {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.31082423038728896,
+            "treatment_accuracy_from_predicted_group": 0.2671300893743793
+          }
+        },
+        "2": {
+          "train_windows": 5101,
+          "validation_windows": 1007,
+          "position_lookup": {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "plant_lookup": {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "camera_lookup": {
+            "n": 1007,
+            "covered": 1007,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.663356504468719,
+            "accuracy_with_uncovered_as_wrong": 0.663356504468719
+          },
+          "plant_centroid": {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.733862959285005,
+            "treatment_accuracy_from_predicted_group": 0.8113207547169812
+          },
+          "camera_centroid": {
+            "n": 1007,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.3644488579940417,
+            "treatment_accuracy_from_predicted_group": 0.31976166832174774
+          }
+        },
+        "3": {
+          "train_windows": 5163,
+          "validation_windows": 963,
+          "position_lookup": {
+            "n": 963,
+            "covered": 963,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "plant_lookup": {
+            "n": 963,
+            "covered": 963,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "camera_lookup": {
+            "n": 963,
+            "covered": 963,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.652128764278297,
+            "accuracy_with_uncovered_as_wrong": 0.652128764278297
+          },
+          "plant_centroid": {
+            "n": 963,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.7092419522326064,
+            "treatment_accuracy_from_predicted_group": 0.7881619937694704
+          },
+          "camera_centroid": {
+            "n": 963,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.4039460020768432,
+            "treatment_accuracy_from_predicted_group": 0.387331256490135
+          }
+        },
+        "4": {
+          "train_windows": 5784,
+          "validation_windows": 922,
+          "position_lookup": {
+            "n": 922,
+            "covered": 922,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "plant_lookup": {
+            "n": 922,
+            "covered": 922,
+            "coverage": 1.0,
+            "accuracy_if_covered": 1.0,
+            "accuracy_with_uncovered_as_wrong": 1.0
+          },
+          "camera_lookup": {
+            "n": 922,
+            "covered": 922,
+            "coverage": 1.0,
+            "accuracy_if_covered": 0.6648590021691974,
+            "accuracy_with_uncovered_as_wrong": 0.6648590021691974
+          },
+          "plant_centroid": {
+            "n": 922,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.6301518438177874,
+            "treatment_accuracy_from_predicted_group": 0.762472885032538
+          },
+          "camera_centroid": {
+            "n": 922,
+            "group_coverage": 1.0,
+            "group_top1_accuracy_if_covered": 0.368763557483731,
+            "treatment_accuracy_from_predicted_group": 0.3665943600867679
+          }
+        }
+      }
+    }
+  }
+}

@@ -33,7 +33,7 @@ def compute_contrast(gray):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument('--data-dir', default='/Users/rainxu/Downloads/2023-2025 Tomato dataset')
+    p.add_argument('--data-dir', default='dataset')
     p.add_argument('--csv', default='data/dataset_ready.csv')
     p.add_argument('--output', default='experiments/results/quality_analysis.json')
     p.add_argument('--sample', type=int, default=0, help='Only process N images (0=all)')

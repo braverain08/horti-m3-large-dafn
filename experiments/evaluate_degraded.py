@@ -90,7 +90,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument('--vision-model', default='data/resnet50_finetuned.pth')
     p.add_argument('--dafn-model', default='data/dafn_t_dim128_best.pth')
-    p.add_argument('--data-dir', default='/Users/rainxu/Downloads/2023-2025 Tomato dataset')
+    p.add_argument('--data-dir', default='dataset')
     p.add_argument('--subset-dir', default='experiments/results/degraded_subsets')
     p.add_argument('--output', default='experiments/results/degraded_eval.json')
     args = p.parse_args()

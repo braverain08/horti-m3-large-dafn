@@ -1,0 +1,66 @@
+{
+  "environment": {
+    "device": "cuda",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "torch": "2.8.0+cu128",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "cpu_threads": 8
+  },
+  "parameters": {
+    "dafn_t_fusion_head": 314650,
+    "resnet50_backbone": 23508032,
+    "total": 23822682
+  },
+  "fusion_state_dict_bytes": 1267495,
+  "fusion_batch_1": {
+    "median_ms": 1.0086074471473694,
+    "p95_ms": 1.0297968983650208,
+    "mean_ms": 1.0096388434370358,
+    "repeats": 300
+  },
+  "fusion_flops_batch_1": 2630240,
+  "fusion_cpu_batch_1": {
+    "median_ms": 0.5388911813497543,
+    "p95_ms": 0.5511566996574402,
+    "mean_ms": 0.5398155252138773,
+    "repeats": 300
+  },
+  "resnet50_batch_1": {
+    "median_ms": 2.260979264974594,
+    "p95_ms": 2.283819019794464,
+    "mean_ms": 2.2661653657754264,
+    "repeats": 150
+  },
+  "full_pipeline_batch_1": {
+    "median_ms": 3.57038713991642,
+    "p95_ms": 3.5956650972366333,
+    "mean_ms": 3.5845418026049933,
+    "repeats": 150
+  },
+  "full_pipeline_peak_cuda_mb_batch_1": 154.16845703125,
+  "fusion_batch_32": {
+    "median_ms": 1.110713928937912,
+    "p95_ms": 1.135651022195816,
+    "mean_ms": 1.1228810374935467,
+    "repeats": 300
+  },
+  "fusion_cpu_batch_32": {
+    "median_ms": 1.2872256338596344,
+    "p95_ms": 1.4239028096199036,
+    "mean_ms": 1.3021578639745712,
+    "repeats": 300
+  },
+  "resnet50_batch_32": {
+    "median_ms": 7.497677579522133,
+    "p95_ms": 7.512595504522324,
+    "mean_ms": 7.498782649636269,
+    "repeats": 150
+  },
+  "full_pipeline_batch_32": {
+    "median_ms": 44.37784478068352,
+    "p95_ms": 44.65845972299576,
+    "mean_ms": 44.18714972833792,
+    "repeats": 150
+  },
+  "full_pipeline_peak_cuda_mb_batch_32": 1803.37109375
+}

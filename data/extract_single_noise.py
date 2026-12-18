@@ -47,7 +47,7 @@ def extract_features(model, x):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument('--data-dir', default='/Users/rainxu/Downloads/2023-2025 Tomato dataset')
+    p.add_argument('--data-dir', default='dataset')
     p.add_argument('--csv', default='data/dataset_ready.csv')
     p.add_argument('--model', default='data/resnet50_finetuned.pth')
     p.add_argument('--out-dir', default='data/')

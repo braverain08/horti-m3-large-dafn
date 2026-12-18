@@ -19,7 +19,7 @@ import torch.nn as nn
 import torchvision.models as models
 import torchvision.transforms as transforms
 
-BASE = r'/Users/rainxu/Downloads/2023-2025 Tomato dataset'
+BASE = r'dataset'
 
 import argparse
 def get_base_path(args):

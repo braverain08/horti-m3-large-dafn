@@ -9,7 +9,7 @@ Key column difference:
 import csv, os, glob, argparse
 from collections import defaultdict
 
-BASE = r'/Users/rainxu/Downloads/2023-2025 Tomato dataset'
+BASE = r'dataset'
 TARGET_FEATURES = ['Plant Height', 'Stem Diameter', 'Leaf Width', 'Leaf Length',
                    'NDVI', 'RVI', 'LNC', 'LNA', 'LAI', 'LDW']
 

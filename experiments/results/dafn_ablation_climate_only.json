@@ -1,0 +1,1742 @@
+[
+  {
+    "accuracy": 0.11136890951276102,
+    "balanced_accuracy": 0.06741573033707865,
+    "macro_f1": 0.04549763033175355,
+    "precision_per_class": [
+      0.0,
+      0.7272727272727273,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.1348314606741573,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.22748815165876776,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        72,
+        222,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        528,
+        192,
+        592,
+        40,
+        72,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.3019662921348315,
+    "auroc_per_class": [
+      0.32303370786516855,
+      0.2808988764044944,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fold": 0,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5544,
+    "validation_windows": 1724,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold0_seed0.pt"
+  },
+  {
+    "accuracy": 0.25986078886310904,
+    "balanced_accuracy": 0.15730337078651685,
+    "macro_f1": 0.07320261437908497,
+    "precision_per_class": [
+      0.0,
+      0.7272727272727273,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.3146067415730337,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.4392156862745098,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        168,
+        126,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        492,
+        448,
+        336,
+        0,
+        108,
+        24,
+        16
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.30019662921348317,
+    "auroc_per_class": [
+      0.31949438202247193,
+      0.2808988764044944,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fold": 0,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5544,
+    "validation_windows": 1724,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold0_seed1.pt"
+  },
+  {
+    "accuracy": 0.06496519721577726,
+    "balanced_accuracy": 0.03932584269662921,
+    "macro_f1": 0.023658639628221376,
+    "precision_per_class": [
+      0.0,
+      0.7272727272727273,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.07865168539325842,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.14195183776932827,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        42,
+        228,
+        6,
+        0,
+        0,
+        24
+      ],
+      [
+        516,
+        112,
+        608,
+        40,
+        84,
+        0,
+        64
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.3020505617977528,
+    "auroc_per_class": [
+      0.32320224719101126,
+      0.2808988764044944,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fold": 0,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5544,
+    "validation_windows": 1724,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold0_seed2.pt"
+  },
+  {
+    "accuracy": 0.08352668213457076,
+    "balanced_accuracy": 0.05758003123910044,
+    "macro_f1": 0.05420872503574059,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.2727272727272727,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0196078431372549,
+      0.1531322505800464,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.03658536585365854,
+      0.23445825932504438,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        282,
+        12,
+        132,
+        174,
+        0
+      ],
+      [
+        17,
+        0,
+        517,
+        22,
+        132,
+        174,
+        0
+      ],
+      [
+        5,
+        0,
+        235,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.39450105650972883,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      0.39517209761602484,
+      0.5,
+      0.2883310719131615,
+      null
+    ],
+    "fold": 1,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5544,
+    "validation_windows": 1724,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold1_seed0.pt"
+  },
+  {
+    "accuracy": 0.12877030162412992,
+    "balanced_accuracy": 0.08584686774941995,
+    "macro_f1": 0.06799387442572741,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25754060324825984,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.33996937212863704,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        288,
+        0,
+        222,
+        90,
+        12
+      ],
+      [
+        0,
+        0,
+        528,
+        0,
+        222,
+        90,
+        22
+      ],
+      [
+        0,
+        0,
+        240,
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.39291409078818834,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      0.3904112004514036,
+      0.5,
+      0.2883310719131615,
+      null
+    ],
+    "fold": 1,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5544,
+    "validation_windows": 1724,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold1_seed1.pt"
+  },
+  {
+    "accuracy": 0.05916473317865429,
+    "balanced_accuracy": 0.04228652017651608,
+    "macro_f1": 0.036034023541541366,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.2727272727272727,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.029411764705882353,
+      0.09744779582366589,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.05309734513274336,
+      0.16310679611650483,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        42,
+        0,
+        234,
+        18,
+        84,
+        222,
+        12
+      ],
+      [
+        72,
+        0,
+        429,
+        33,
+        84,
+        222,
+        22
+      ],
+      [
+        30,
+        0,
+        195,
+        15,
+        0,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.3930316438045988,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      0.3907638595006348,
+      0.5,
+      0.2883310719131615,
+      null
+    ],
+    "fold": 1,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5544,
+    "validation_windows": 1724,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold1_seed2.pt"
+  },
+  {
+    "accuracy": 0.08577712609970674,
+    "balanced_accuracy": 0.04513888888888889,
+    "macro_f1": 0.05265526552655265,
+    "precision_per_class": [
+      0.47368421052631576,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.13541666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.2106210621062106,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        117,
+        0,
+        333,
+        153,
+        0,
+        0,
+        261
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        65,
+        0,
+        185,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        65,
+        0,
+        185,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.29626097147416713,
+    "auroc_per_class": [
+      0.2604166666666667,
+      null,
+      null,
+      0.3141831238779174,
+      null,
+      null,
+      0.3141831238779174
+    ],
+    "fold": 2,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5904,
+    "validation_windows": 1364,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold2_seed0.pt"
+  },
+  {
+    "accuracy": 0.15175953079178886,
+    "balanced_accuracy": 0.07986111111111112,
+    "macro_f1": 0.06364335126825518,
+    "precision_per_class": [
+      0.47368421052631576,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.23958333333333334,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.31821675634127594,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        207,
+        9,
+        234,
+        216,
+        0,
+        0,
+        198
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        115,
+        5,
+        130,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        115,
+        5,
+        130,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.29626097147416713,
+    "auroc_per_class": [
+      0.2604166666666667,
+      null,
+      null,
+      0.3141831238779174,
+      null,
+      null,
+      0.3141831238779174
+    ],
+    "fold": 2,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5904,
+    "validation_windows": 1364,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold2_seed1.pt"
+  },
+  {
+    "accuracy": 0.09237536656891496,
+    "balanced_accuracy": 0.04861111111111111,
+    "macro_f1": 0.03716814159292036,
+    "precision_per_class": [
+      0.47368421052631576,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.14583333333333334,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.22300884955752215,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        126,
+        9,
+        297,
+        342,
+        0,
+        18,
+        72
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        70,
+        5,
+        165,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        70,
+        5,
+        165,
+        0,
+        0,
+        10,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.29626097147416713,
+    "auroc_per_class": [
+      0.2604166666666667,
+      null,
+      null,
+      0.3141831238779174,
+      null,
+      null,
+      0.3141831238779174
+    ],
+    "fold": 2,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5904,
+    "validation_windows": 1364,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold2_seed2.pt"
+  },
+  {
+    "accuracy": 0.1469265367316342,
+    "balanced_accuracy": 0.125,
+    "macro_f1": 0.042328042328042326,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.21052631578947367
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2962962962962963
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        245
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        294
+      ],
+      [
+        20,
+        136,
+        0,
+        0,
+        36,
+        4,
+        196
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        20,
+        136,
+        0,
+        0,
+        36,
+        4,
+        196
+      ]
+    ],
+    "auroc_ovr": 0.45913850219845204,
+    "auroc_per_class": [
+      null,
+      0.32287822878228783,
+      0.5143907156673114,
+      0.6422721955024048,
+      null,
+      null,
+      0.3570128688418042
+    ],
+    "fold": 3,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5934,
+    "validation_windows": 1334,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold3_seed0.pt"
+  },
+  {
+    "accuracy": 0.13493253373313344,
+    "balanced_accuracy": 0.11479591836734694,
+    "macro_f1": 0.048115477145148355,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.21052631578947367
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.45918367346938777
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.28869286287089013
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        225
+      ],
+      [
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        270
+      ],
+      [
+        44,
+        160,
+        0,
+        0,
+        8,
+        0,
+        180
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        44,
+        160,
+        0,
+        0,
+        8,
+        0,
+        180
+      ]
+    ],
+    "auroc_ovr": 0.4551042016641251,
+    "auroc_per_class": [
+      null,
+      0.32302583025830256,
+      0.4995357833655706,
+      0.6408423241908229,
+      null,
+      null,
+      0.3570128688418042
+    ],
+    "fold": 3,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5934,
+    "validation_windows": 1334,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold3_seed1.pt"
+  },
+  {
+    "accuracy": 0.14767616191904048,
+    "balanced_accuracy": 0.12744897959183674,
+    "macro_f1": 0.06475439415252389,
+    "precision_per_class": [
+      0.0,
+      0.0199203187250996,
+      0.0,
+      0.23809523809523808,
+      0.0,
+      0.0,
+      0.21052631578947367
+    ],
+    "recall_per_class": [
+      0.0,
+      0.02,
+      0.0,
+      0.05102040816326531,
+      0.0,
+      0.0,
+      0.4387755102040816
+    ],
+    "f1_per_class": [
+      0.0,
+      0.01996007984031936,
+      0.0,
+      0.08403361344537814,
+      0.0,
+      0.0,
+      0.28453267162944584
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        5,
+        0,
+        20,
+        5,
+        0,
+        215
+      ],
+      [
+        6,
+        6,
+        0,
+        24,
+        6,
+        0,
+        258
+      ],
+      [
+        16,
+        120,
+        0,
+        20,
+        64,
+        0,
+        172
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        120,
+        0,
+        20,
+        64,
+        0,
+        172
+      ]
+    ],
+    "auroc_ovr": 0.4528620971200413,
+    "auroc_per_class": [
+      null,
+      0.32287822878228783,
+      0.5026305609284333,
+      0.6289267299276399,
+      null,
+      null,
+      0.3570128688418042
+    ],
+    "fold": 3,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 5934,
+    "validation_windows": 1334,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold3_seed2.pt"
+  },
+  {
+    "accuracy": 0.0962566844919786,
+    "balanced_accuracy": 0.09313725490196079,
+    "macro_f1": 0.051798197203826335,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.45454545454545453,
+      0.5454545454545454,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.058823529411764705,
+      0.12745098039215685,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.10416666666666667,
+      0.20662251655629135,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        120,
+        10,
+        145,
+        140,
+        30,
+        65,
+        0
+      ],
+      [
+        144,
+        12,
+        174,
+        168,
+        36,
+        78,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.5,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      null,
+      0.5,
+      0.5,
+      null
+    ],
+    "fold": 4,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 6146,
+    "validation_windows": 1122,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold4_seed0.pt"
+  },
+  {
+    "accuracy": 0.08110516934046345,
+    "balanced_accuracy": 0.08333333333333334,
+    "macro_f1": 0.04007445088465522,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.45454545454545453,
+      0.5454545454545454,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.10784313725490197,
+      0.058823529411764705,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.17432646592709986,
+      0.10619469026548672,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        75,
+        50,
+        90,
+        155,
+        55,
+        30,
+        55
+      ],
+      [
+        90,
+        60,
+        108,
+        186,
+        66,
+        36,
+        66
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.5,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      null,
+      0.5,
+      0.5,
+      null
+    ],
+    "fold": 4,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 6146,
+    "validation_windows": 1122,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold4_seed1.pt"
+  },
+  {
+    "accuracy": 0.2103386809269162,
+    "balanced_accuracy": 0.20098039215686272,
+    "macro_f1": 0.07880522821456375,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.45454545454545453,
+      0.5454545454545454,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.09803921568627451,
+      0.30392156862745096,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16129032258064516,
+      0.3903462749213011,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        70,
+        30,
+        90,
+        110,
+        50,
+        155,
+        5
+      ],
+      [
+        84,
+        36,
+        108,
+        132,
+        60,
+        186,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.5,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      null,
+      0.5,
+      0.5,
+      null
+    ],
+    "fold": 4,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "climate_only",
+    "train_windows": 6146,
+    "validation_windows": 1122,
+    "parameters": 52122,
+    "checkpoint": "experiments/checkpoints/ablation_climate_only/treatment_climate_only_full_fold4_seed2.pt"
+  }
+]

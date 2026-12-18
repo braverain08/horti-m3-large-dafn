@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and the original Horti-M3-Tomato data descriptor."
+title: "DAFN-T: A Leakage-Controlled Evaluation of Temporal Multimodal Fusion for Greenhouse Tomato Fertilization-Treatment Classification"
+type: software
+authors:
+  - family-names: "Xu"
+    given-names: "Xiaoyu"
+  - family-names: "Cui"
+    given-names: "Huazhen"
+  - family-names: "Wang"
+    given-names: "Chaoyu"
+license: MIT
+year: 2026
+references:
+  - type: generic
+    title: "2023-2025 Tomato dataset (Horti-M3-Tomato)"
+    authors:
+      - family-names: "He"
+        given-names: "Yifei"
+      - family-names: "Gong"
+        given-names: "Yu"
+      - family-names: "Zhang"
+        given-names: "Xuefeng"
+    year: 2025
+    notes: "Dataset DOI: 10.5281/zenodo.17217565"

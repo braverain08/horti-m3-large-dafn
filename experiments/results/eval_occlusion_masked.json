@@ -1,0 +1,1742 @@
+[
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1420
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.40707748127340826,
+    "auroc_per_class": [
+      0.5372167602996255,
+      0.276938202247191,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fold": 0,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1724
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300
+      ],
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1412
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.40716760299625465,
+    "auroc_per_class": [
+      0.5710252808988764,
+      0.24330992509363294,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fold": 0,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1724
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1420
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.41058052434456926,
+    "auroc_per_class": [
+      0.5792275280898876,
+      0.24193352059925094,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fold": 0,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1724
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        17,
+        0,
+        0,
+        1,
+        0,
+        594
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        859
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        239
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.46181971489438994,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      0.5576479992476607,
+      0.3365628415006379,
+      0.4912483039348711,
+      null
+    ],
+    "fold": 1,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1724
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        602
+      ],
+      [
+        0,
+        13,
+        0,
+        0,
+        0,
+        0,
+        849
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        238
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.4912918279979213,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      0.5848820943245404,
+      0.39193775873299563,
+      0.49705563093622795,
+      null
+    ],
+    "fold": 1,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1724
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        8,
+        0,
+        592
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        861
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        250
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.49685901515522374,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      0.6009530610805474,
+      0.4298682177636856,
+      0.45975576662143824,
+      null
+    ],
+    "fold": 1,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1724
+  },
+  {
+    "accuracy": 0.18328445747800587,
+    "balanced_accuracy": 0.3333333333333333,
+    "macro_f1": 0.10785159620362382,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.27502750275027504
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4314063848144953
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        360,
+        0,
+        0,
+        0,
+        0,
+        504
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        95,
+        0,
+        0,
+        0,
+        0,
+        155
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        250
+      ]
+    ],
+    "auroc_ovr": 0.6138252765033135,
+    "auroc_per_class": [
+      0.4002962962962963,
+      null,
+      null,
+      0.5632710951526032,
+      null,
+      null,
+      0.8779084380610412
+    ],
+    "fold": 2,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1364
+  },
+  {
+    "accuracy": 0.18328445747800587,
+    "balanced_accuracy": 0.3333333333333333,
+    "macro_f1": 0.09231905465288036,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.22644927536231885
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.36927621861152143
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        199,
+        0,
+        0,
+        0,
+        0,
+        665
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        61,
+        0,
+        0,
+        0,
+        0,
+        189
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        250
+      ]
+    ],
+    "auroc_ovr": 0.595267404747656,
+    "auroc_per_class": [
+      0.5661666666666667,
+      null,
+      null,
+      0.3247468581687612,
+      null,
+      null,
+      0.8948886894075404
+    ],
+    "fold": 2,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1364
+  },
+  {
+    "accuracy": 0.18328445747800587,
+    "balanced_accuracy": 0.3333333333333333,
+    "macro_f1": 0.10869565217391305,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2777777777777778
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4347826086956522
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        351,
+        0,
+        0,
+        0,
+        0,
+        513
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        113,
+        0,
+        0,
+        0,
+        0,
+        137
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        250
+      ]
+    ],
+    "auroc_ovr": 0.6302651882882283,
+    "auroc_per_class": [
+      0.42653703703703705,
+      null,
+      null,
+      0.5467109515260323,
+      null,
+      null,
+      0.9175475763016158
+    ],
+    "fold": 2,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1364
+  },
+  {
+    "accuracy": 0.27886056971514245,
+    "balanced_accuracy": 0.23760714285714285,
+    "macro_f1": 0.09087138820526844,
+    "precision_per_class": [
+      0.0,
+      0.014705882352941176,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2935126582278481
+    ],
+    "recall_per_class": [
+      0.0,
+      0.004,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.9464285714285714
+    ],
+    "f1_per_class": [
+      0.0,
+      0.006289308176100629,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.44806763285024154
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        248
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        299
+      ],
+      [
+        1,
+        45,
+        0,
+        0,
+        0,
+        0,
+        346
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        21,
+        0,
+        0,
+        0,
+        0,
+        371
+      ]
+    ],
+    "auroc_ovr": 0.5299794041610242,
+    "auroc_per_class": [
+      null,
+      0.5223136531365313,
+      0.38436492585428755,
+      0.6280195199098748,
+      null,
+      null,
+      0.5852195177434031
+    ],
+    "fold": 3,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1334
+  },
+  {
+    "accuracy": 0.2518740629685157,
+    "balanced_accuracy": 0.21790816326530613,
+    "macro_f1": 0.07846166471758888,
+    "precision_per_class": [
+      0.0,
+      0.05813953488372093,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.28397212543554007
+    ],
+    "recall_per_class": [
+      0.0,
+      0.04,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.8316326530612245
+    ],
+    "f1_per_class": [
+      0.0,
+      0.04739336492890995,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4233766233766233
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        10,
+        0,
+        0,
+        5,
+        0,
+        234
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        291
+      ],
+      [
+        0,
+        87,
+        0,
+        0,
+        8,
+        0,
+        297
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        66,
+        0,
+        0,
+        0,
+        0,
+        326
+      ]
+    ],
+    "auroc_ovr": 0.5111311307766524,
+    "auroc_per_class": [
+      null,
+      0.48491512915129154,
+      0.3866924564796905,
+      0.6060298323150917,
+      null,
+      null,
+      0.5668871051605355
+    ],
+    "fold": 3,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1334
+  },
+  {
+    "accuracy": 0.2623688155922039,
+    "balanced_accuracy": 0.22430102040816327,
+    "macro_f1": 0.07703254511765152,
+    "precision_per_class": [
+      0.0,
+      0.01910828025477707,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2993960310612597
+    ],
+    "recall_per_class": [
+      0.0,
+      0.012,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.8852040816326531
+    ],
+    "f1_per_class": [
+      0.0,
+      0.014742014742014743,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.44745325596389435
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        0,
+        6,
+        0,
+        239
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300
+      ],
+      [
+        1,
+        109,
+        0,
+        0,
+        9,
+        0,
+        273
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        45,
+        0,
+        0,
+        0,
+        0,
+        347
+      ]
+    ],
+    "auroc_ovr": 0.5140364453033908,
+    "auroc_per_class": [
+      null,
+      0.4928560885608856,
+      0.4030560928433269,
+      0.5902118809307162,
+      null,
+      null,
+      0.5700217188786343
+    ],
+    "fold": 3,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1334
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        510
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        609
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.4140410739459182,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      null,
+      0.10820517749583494,
+      0.7198769703960015,
+      null
+    ],
+    "fold": 4,
+    "seed": 0,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1122
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        510
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        606
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.4207244008714597,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      null,
+      0.1761758298090478,
+      0.6652729719338716,
+      null
+    ],
+    "fold": 4,
+    "seed": 1,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1122
+  },
+  {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "precision_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recall_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "f1_per_class": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        510
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        610
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "auroc_ovr": 0.381443034730232,
+    "auroc_per_class": [
+      null,
+      null,
+      null,
+      null,
+      0.22986671792900168,
+      0.5330193515314623,
+      null
+    ],
+    "fold": 4,
+    "seed": 2,
+    "task": "treatment",
+    "variant": "full",
+    "input_mode": "full",
+    "split_mode": "camera",
+    "features_file": "data/features_occlusion_masked.npz",
+    "parameters": 314650,
+    "validation_windows": 1122
+  }
+]

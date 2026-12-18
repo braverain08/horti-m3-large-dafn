@@ -15,7 +15,7 @@ import openpyxl
 from collections import defaultdict
 from datetime import datetime
 
-BASE = r'/Users/rainxu/Downloads/2023-2025 Tomato dataset'
+BASE = r'dataset'
 
 SENSOR_KEYWORDS = {
     'Air_Temperature': ['Air Temperature', '空气温度'],

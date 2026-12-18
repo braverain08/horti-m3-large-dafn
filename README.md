@@ -1,218 +1,151 @@
-# Horti-M3-Large & DAFN-T
+# DAFN-T: A Leakage-Controlled Evaluation of Temporal Multimodal Fusion for Greenhouse Tomato Fertilization-Treatment Classification
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.x-orange.svg)](https://pytorch.org/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17217565.svg)](https://zenodo.org/records/17217565)
+This repository contains an independent revision study using the publicly available **Horti-M3-Tomato** dataset collected and released by Gong et al. The repository authors did not collect or annotate the dataset and do not claim ownership of it.
 
-**Code for:** *"Horti-M3-Large: A Large-Scale Benchmark and Adaptive Temporal Fusion Framework for Tomato Stress Diagnosis in Cold-Region Greenhouses"*
+The revised manuscript evaluates **seven-class fertilization-treatment classification** (treatments 1-6 and CK) with camera-disjoint folds. The original stress labels are retained only for the data audit because they are assigned at treatment/date level and are strongly confounded with season.
 
-This repository contains the complete pipeline for constructing the **Horti-M3-Large** dataset and reproducing all experiments with the **DAFN-T** framework for multimodal stress diagnosis in cold-region greenhouses.
+## Dataset
 
----
+- Paper: Y. Gong et al., *A Three-Year Multimodal Holistic Dataset for Horticultural Tomato Cultivation*, Scientific Data 13, 726 (2026), https://doi.org/10.1038/s41597-026-07074-w
+- Data: "2023-2025 Tomato dataset" (Horti-M3-Tomato), Zenodo, 2025, https://doi.org/10.5281/zenodo.17217565
+- Dataset use and redistribution are governed by the CC BY 4.0 license published on Zenodo.
 
-## Overview
+The code in this repository is independently developed and licensed under the MIT License. The code license does not apply to the dataset.
+For raw crop reconstruction, extract the public archive to `dataset/` and follow
+`tooling/README.md`; the released manifest can also be used directly for the
+feature-extraction commands below.
 
-Cold-region greenhouses face unique challenges: extreme temperature fluctuations, prolonged low-light periods, and condensation that degrades visual data. This work makes three contributions:
+## Evaluation Design
 
-1. **Horti-M3-Large** — The largest known benchmark for cold-region greenhouse stress diagnosis (9,384 annotated samples, 108 tomato plants, 3 growing seasons, 3 modalities)
-2. **Systematic evaluation** — Demonstrates frozen ImageNet features achieve only 37.7% accuracy, while fine-tuning on Horti-M3-Large yields 97.4%
-3. **DAFN-T** — A lightweight adaptive temporal fusion framework (~80K parameters, 1.5ms CPU inference) designed for robust performance under visual data degradation
+- **Unit of analysis:** one plant crop on one date, aggregated into five-observation temporal windows.
+- **Inputs:** ResNet50 crop features and six automatic greenhouse climate variables.
+- **Target:** treatment label in `{1, 2, 3, 4, 5, 6, CK}`.
+- **Split:** five camera-disjoint folds with no shared source images between training and validation.
+- **Paper tags:** reviewed per-plant rectangles are unioned and applied across that plant's observations. The mask configuration is in `tooling/tag_masks.json`.
+- **Final DAFN-T head:** FAM dimension 128, MRDS modality scoring, single-layer GRU with hidden size 80, and a seven-class classifier (314,650 parameters excluding ResNet50).
 
----
+The final cropped manifest is `data/experiment_manifest.csv`. It contains 7,884 plant-date records and references 35,065 plant crops.
 
-## Repository Structure
+Files under `experiments/results/` are compact, publication-supporting result
+summaries. They retain fold/seed metrics, confusion matrices, per-class
+precision/recall/F1, MRDS audit values, shortcut diagnostics, and complexity
+measurements, while omitting row-level `predictions`, `targets`, `probabilities`,
+and repeated group arrays. Running the documented scripts regenerates the full
+intermediate outputs.
 
-```
-├── data/
-│   ├── 01_unify_csv.py         # Unify raw agronomic CSVs
-│   ├── 02_parse_labels.py      # Parse stress labels from growth records
-│   ├── 03_parse_sensors.py     # Process environmental sensor data
-│   ├── 04_build_dataset.py     # Build final dataset with plant-wise split
-│   ├── 05_extract_features.py  # Extract frozen ResNet50 features
-│   ├── 06_finetune_resnet.py   # Fine-tune ResNet50 on Horti-M3-Large
-│   ├── 07_extract_logits.py    # Extract logits (2 modalities: image + agronomic)
-│   ├── 08_extract_logits3d.py  # Extract logits (3 modalities: + sensor)
-│   └── 99_gradcam.py           # Grad-CAM visualization
-├── experiments/
-│   ├── run.py                  # Main experiment runner
-├── models/
-│   ├── __init__.py
-│   ├── dafn.py                 # Original DAFN (dual-branch, frozen backbone)
-│   ├── dafn_ft.py              # DAFN variants with fine-tuned backbone
-│   └── checkpoint_loader.py    # Load the released DAFN-T checkpoint
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
+## Reproducing the Main Experiments
 
----
-
-## Requirements
-
-```
-torch>=2.0.0
-torchvision>=0.15.0
-numpy>=1.24
-scikit-learn>=1.3
-Pillow>=10.0
-tqdm>=4.65
-openpyxl>=3.1
-```
-
-Install with:
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Pre-trained Models
-
-The released checkpoints are available as GitHub Release assets (tag `v1.0-pretrained`):
-
-- **DAFN-T (d=128)**: [`dafn_t_dim128_best.pth`](https://github.com/braverain08/horti-m3-large-dafn/releases/download/v1.0-pretrained/dafn_t_dim128_best.pth) — temporal fusion model used for robustness, ablation, and MRDS-weight analyses.
-- **Fine-tuned ResNet50**: [`resnet50_finetuned.pth`](https://github.com/braverain08/horti-m3-large-dafn/releases/download/v1.0-pretrained/resnet50_finetuned.pth) — in-domain backbone used to generate fine-tuned visual features and logits.
-
-Place both files under `data/` so the evaluation scripts' default paths work.
-
-Load the released DAFN-T checkpoint with the compatibility loader:
-
-```python
-from models.checkpoint_loader import load_dafn_t
-model = load_dafn_t("data/dafn_t_dim128_best.pth")
-```
-
----
-
-## Reproducing Experiments
-
-### 1. Download the Dataset
-
-The experiment uses the **Horti-M3-Large** dataset (Gong et al., 2026), which consists of:
-
-- **RGB images** — 9,384 annotated greenhouse plant images (3 growing seasons)
-- **Agronomic measurements** — 8 physiological indices per observation
-- **Environmental sensor data** — temperature, humidity, light intensity, CO₂ (hourly)
-
-The dataset is hosted on **Zenodo**:
-
-```
-🔗 https://zenodo.org/records/17217565
-```
-
-Download the ZIP file, extract to a local directory, and set `--data-dir` accordingly.
-
-**Expected directory structure after extraction:**
-
-```
-2023-2025 Tomato dataset/
-├── images/       # RGB images: {plant_id}_{date}_{index}.jpg
-├── agronomic/    # Growth index CSVs per season
-├── sensor/       # Environmental sensor data
-└── metadata/     # Plant-wise train/val/test split
-```
-
-> 📌 If you use this dataset in your research, please cite the original paper (see [Citation](#citation)).
-
-### 2. Build the Dataset (from raw data)
+Extract clean ImageNet ResNet50 features with the per-plant mask union:
 
 ```bash
-# Step 1: Unify raw agronomic CSVs
-python data/01_unify_csv.py
-
-# Step 2: Parse stress labels
-python data/02_parse_labels.py
-
-# Step 3: Process sensor data
-python data/03_parse_sensors.py
-
-# Step 4: Build final dataset with plant-wise split
-python data/04_build_dataset.py
+python data/extract_visual_features_v2.py \
+  --manifest data/experiment_manifest.csv \
+  --output data/features_clean_masked.npz \
+  --tag-masks tooling/tag_masks.json \
+  --mask-scope plant_union \
+  --degradation clean \
+  --batch-size 128 \
+  --workers 8
 ```
 
-### 3. Extract Features (GPU recommended)
+Train the five camera-disjoint folds with matched seeds:
 
 ```bash
-# Extract frozen ResNet50 features
-python data/05_extract_features.py \
-    --input data/dataset_ready.csv \
-    --output data/image_features.npy \
-    --data-dir /path/to/dataset
-
-# Fine-tune ResNet50 on the dataset
-python data/06_finetune_resnet.py
-
-# Extract fine-tuned logits (2 modalities)
-python data/07_extract_logits.py
-
-# Extract fine-tuned logits (3 modalities, optional)
-python data/08_extract_logits3d.py
+python experiments/train_features_cv.py \
+  --features data/features_clean_masked.npz \
+  --output experiments/results/dafn_treatment_full_cv.json \
+  --tasks treatment \
+  --folds 0,1,2,3,4 \
+  --seeds 0,1,2 \
+  --epochs 25 \
+  --batch-size 64 \
+  --variant full \
+  --input-mode full \
+  --checkpoint-dir experiments/checkpoints/final
 ```
 
-### 4. Run Experiments
+Supported ablations are `--variant no_mrds`, `--variant no_gru`, `--input-mode rgb_only`, and `--input-mode climate_only`.
+
+Run the camera-disjoint classical baselines (requires scikit-learn):
 
 ```bash
-# Main experiments (image + agronomic)
-python experiments/run.py
-
-# With sensor data
-python experiments/run.py --use_sensor
-
-# Grad-CAM visualization
-python data/99_gradcam.py
+python experiments/evaluate_baselines.py \
+  --features data/features_clean_masked.npz \
+  --output experiments/results/treatment_baselines_logistic.json \
+  --models logistic \
+  --feature-sets rgb,climate,rgb_climate
 ```
 
-### 5. Reproduce Paper Tables
-
-| Table | Script |
-|-------|--------|
-| Table 2 (image quality) | `python experiments/quality_analysis.py` |
-| Table 4 (complexity / Pi estimate) | `python experiments/benchmark_raspberrypi.py` |
-| Table 5 (frozen vs. fine-tuned) | `python data/05_extract_features.py` + `python data/06_finetune_resnet.py` + `python experiments/run.py --features data/image_features.npy` |
-| Table 6 (clean modality analysis) | `python experiments/run.py` |
-| Table 7 (degradation robustness) | `python experiments/run_table4_table6.py` + `python experiments/evaluate_degraded.py` |
-| Table 11 (mainstream fusion) | `python experiments/run_repeat_baselines.py` + `python experiments/significance_test.py` |
-| Figures 1–5 (Grad-CAM) | `python data/99_gradcam.py` |
-| Figure 6 (MRDS weights) | `python experiments/visualize_mrds_real.py` |
-
----
-
-## Citation
-
-If you use this code or the Horti-M3-Large dataset in your research, please cite:
-
-```bibtex
-@article{gong2026hortim3large,
-  title={Horti-M3-Large: A Large-Scale Benchmark and Adaptive Temporal Fusion Framework for Tomato Stress Diagnosis in Cold-Region Greenhouses},
-  author={Gong, Yu and He, Yifei and Zhang, Xuefeng},
-  journal={Computers and Electronics in Agriculture},
-  year={2026},
-  note={Dataset: \url{https://doi.org/10.5281/zenodo.17217565}}
-}
+```bash
+python experiments/evaluate_fixed_baselines.py \
+  --features data/features_clean_masked.npz \
+  --output experiments/results/treatment_fixed_baselines.json \
+  --models linear_svm,random_forest \
+  --feature-sets rgb,climate,rgb_climate
 ```
 
----
+```bash
+python tools/combine_baseline_results.py \
+  --inputs experiments/results/treatment_baselines_logistic.json \
+           experiments/results/treatment_fixed_baselines.json \
+  --output experiments/results/treatment_baselines.json
+```
 
-## Dataset DOI
+Extract features for a fixed degradation condition:
 
-The **Horti-M3-Large** dataset is archived on Zenodo:
+```bash
+python data/extract_visual_features_v2.py \
+  --manifest data/experiment_manifest.csv \
+  --output data/features_combined_masked.npz \
+  --tag-masks tooling/tag_masks.json \
+  --mask-scope plant_union \
+  --degradation combined \
+  --degradation-seed 42
+```
 
-| Identifier | Link |
-|------------|------|
-| **Dataset DOI** | [10.5281/zenodo.17217565](https://zenodo.org/records/17217565) |
+Available degradation conditions are `clean`, `noise`, `brightness`, `occlusion`, and `combined`. Degradation is applied after paper-label masking and before resizing.
 
-To cite the dataset directly, use:
+Evaluate saved DAFN-T checkpoints on a degraded feature file:
 
-> Gong, Y., He, Y., & Zhang, X. (2026). *Horti-M3-Large: Tomato Stress Dataset for Cold-Region Greenhouses (2023–2025)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.17217565
+```bash
+python experiments/evaluate_dafn_features.py \
+  --features data/features_combined_masked.npz \
+  --checkpoint-dir experiments/checkpoints/final \
+  --output experiments/results/eval_combined_masked.json \
+  --folds 0,1,2,3,4 \
+  --seeds 0,1,2
+```
 
-> **Tip:** After making this repository public (post-publication), enable the [Zenodo–GitHub integration](https://zenodo.org/account/settings/github/) to auto-archive releases and obtain a separate DOI for the code.
+Aggregate out-of-fold metrics and grouped-bootstrap intervals:
 
----
+```bash
+python experiments/summarize_results.py \
+  --main experiments/results/dafn_treatment_full_cv.json \
+  --baselines experiments/results/treatment_baselines.json \
+  --output experiments/results/treatment_summary.json
+```
 
-## License
+Create the compact result set without row-level prediction arrays:
 
-This project is licensed under the MIT License.
+```bash
+python tools/compact_results.py \
+  --source experiments/results \
+  --output experiments/results
+```
 
-## Contact
+Measure parameters, FLOPs, latency, and memory:
 
-Yu Gong — gongyu6982@163.com  
-Heilongjiang Academy of Agricultural Sciences, Harbin, China
+```bash
+python tools/benchmark_dafn_final.py \
+  --output experiments/results/complexity.json
+```
+
+## Provenance
+
+See `DATA_PROVENANCE.md` for the distinction between the public dataset, the independently developed code, and the revised evaluation unit. Older scripts retained in `experiments/` and `data/` document the original submission but are not used for the revised main results.

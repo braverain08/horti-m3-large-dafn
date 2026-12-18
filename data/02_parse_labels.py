@@ -10,7 +10,7 @@ Also exports 5-class:   Healthy / Pest / Disease / PestDisease / Other
 import os, csv, re, openpyxl
 from collections import defaultdict, Counter
 
-BASE = r'/Users/rainxu/Downloads/2023-2025 Tomato dataset'
+BASE = r'dataset'
 
 # Treatment → plants (raw numbers, without 'L' prefix)
 TREATMENT_MAP = {
